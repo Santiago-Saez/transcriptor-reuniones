@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+*.pyc
+*_16k.wav
+test1.wav
+test45.wav
+reunion45.wav
+acta_test1.md
+acta_test45.md
+acta_reunion45.md
+muestra*.mp3
